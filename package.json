@@ -1,0 +1,13 @@
+{
+  "name": "tamasha-landing-page",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Tamasha — a streaming-service landing page built with plain HTML, CSS, and JavaScript (no build tooling required).",
+  "scripts": {
+    "start": "npx serve .",
+    "lint": "oxlint"
+  },
+  "devDependencies": {
+    "oxlint": "^1.71.0"
+  }
+}

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f5b301" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#f5b301" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <ellipse cx="300" cy="300" rx="270" ry="120" stroke="#8b5cf6" stroke-opacity="0.35" stroke-width="1.5" transform="rotate(-18 300 300)" />
+  <ellipse cx="300" cy="300" rx="220" ry="95" stroke="#f5b301" stroke-opacity="0.4" stroke-width="1.5" transform="rotate(12 300 300)" />
+  <ellipse cx="300" cy="300" rx="160" ry="68" stroke="#ffd873" stroke-opacity="0.5" stroke-width="1.5" transform="rotate(-6 300 300)" />
+  <circle cx="300" cy="300" r="75" fill="url(#coreGlow)" />
+  <path d="M283 272L328 300L283 328Z" fill="#0a0a0d" stroke="#f5b301" stroke-width="2.5" stroke-linejoin="round" />
+  <circle cx="120" cy="140" r="3" fill="#ffd873" />
+  <circle cx="500" cy="180" r="2.5" fill="#8b5cf6" />
+  <circle cx="470" cy="460" r="3" fill="#f5b301" />
+  <circle cx="90" cy="440" r="2" fill="#ffd873" />
+  <circle cx="470" cy="120" r="2" fill="#f5b301" />
+  <circle cx="110" cy="480" r="2.5" fill="#8b5cf6" />
+</svg>
