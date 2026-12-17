@@ -1,4 +1,5 @@
 # Tamasha — Stream Beyond the Ordinary
+LIVE DEMO LINK:-https://tamasha-streaming.vercel.app/
 
 A streaming-service landing page built with plain HTML, CSS, and
 JavaScript — no framework, no bundler, no build step.
